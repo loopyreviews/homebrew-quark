@@ -4,28 +4,28 @@
 class Quark < Formula
   desc "Queue jobs, run services and push images on a Quark cluster"
   homepage "https://github.com/loopyreviews/quark"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/loopyreviews/quark/releases/download/v0.2.0/quark-0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "1cbebf14b4f51fefea35ffa005f44286d5c05d67d5750b8b28c03b7242a9beb2"
+      url "https://github.com/loopyreviews/quark/releases/download/v0.2.1/quark-0.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "3cfa4a96b2c4f442270bc65bebef6fd2b05aa9ef64f3c3dc6b814c5b82444be5"
     end
     on_intel do
-      url "https://github.com/loopyreviews/quark/releases/download/v0.2.0/quark-0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "2007a227ce3ff6b0fdcf46d12599d7331411a83d4a6735c0ccb184afe9c32477"
+      url "https://github.com/loopyreviews/quark/releases/download/v0.2.1/quark-0.2.1-x86_64-apple-darwin.tar.gz"
+      sha256 "5b7a00c6a613cd98d73e64c1fe323d62c1382af02802ba52dd60497971eebfd9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/loopyreviews/quark/releases/download/v0.2.0/quark-0.2.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "20a941bd2545350d21346d8cc1ad3b6ab5635aaea7c183f15f21dd25efbd6a4e"
+      url "https://github.com/loopyreviews/quark/releases/download/v0.2.1/quark-0.2.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "be202762b1e1767fb542a44e6103b9e2f93fd2900e040e2046ddab1abe50d2b7"
     end
     on_intel do
-      url "https://github.com/loopyreviews/quark/releases/download/v0.2.0/quark-0.2.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "531c53f20758b3e4cecf8ce45abd336479cbbc5416841308e888d71e9800b7ad"
+      url "https://github.com/loopyreviews/quark/releases/download/v0.2.1/quark-0.2.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "41a06ade358da8d7300af32374f93f3c202851a6d28dfc4e6fd0019656ce070c"
     end
   end
 
